@@ -22,6 +22,9 @@ const prisma = new PrismaClient();
  */
 export const authMiddleware = async (req: Request, res: Response, next: NextFunction) => {
   try {
+    // NOTIFICATIONS_REVIEW: CRITICAL - this is just accepting a string from the
+    // headers, meaning anyone who finds out another user's id can impersonate
+    // them.  We should use JWTs to encrypt the user id and other auth data.
     const userId = req.headers['x-auth-user-id'] as string;
 
     if (!userId) {
