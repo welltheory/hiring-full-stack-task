@@ -1,5 +1,7 @@
 import { BaseEntity } from './base.entity';
 
+// NOTIFICATIONS_REVIEW: LOW - This class is not used anywhere.  We should remove it.
+
 export type NotificationEntityData = {
   id: string;
   userId: string;

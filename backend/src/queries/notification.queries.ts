@@ -1,6 +1,8 @@
 import { prisma } from '$prisma/client';
 
-// DEPRECATED 
+// NOTIFICATIONS_REVIEW: LOW - This class is deprecated.  We need to move all
+// interactions with prisma into the NotificationService.
+
 export class NotificationQueries {
   async getNotificationsForUser(userId: string) {
     // OLD PATTERN - No DTO mapping

@@ -10,6 +10,9 @@ export class NotificationModel {
     });
   }
 
+  // NOTIFICATIONS_REVIEW: MEDIUM - the above markAsRead methos is already
+  // implemented in the NotificationService, we shoujld likewise implement this
+  // markAllAsRead method in the NotificationService, then remove this class.
   static async markAllAsRead(userId: string) {
     return prisma.notification.updateMany({
       where: {
